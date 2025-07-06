@@ -23,6 +23,8 @@ Aplikacja skierowana jest do czytelników, którzy chcą gromadzić i organizowa
 *   Eksport i import danych
 *   Konfigurowalny system schematów kolorów
 
+
+
 ## 2. Struktura projektu
 
 
