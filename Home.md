@@ -1,0 +1,13 @@
+  - Główne funkcje aplikacji
+  - Struktura projektu
+  - Widoki
+  - Frameworki i zależności
+  - Architektura
+  - Stan aplikacji
+  - Komunikacja
+  - Dane
+  - Lokalizacja
+  - Mechanizmy specjalne
+  - Przykładowy przepływ
+  - Pomysły na rozszerzenia
+  - Kontakt
