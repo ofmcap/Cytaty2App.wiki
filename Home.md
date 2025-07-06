@@ -4,7 +4,7 @@ Witamy w oficjalnej dokumentacji technicznej aplikacji **Cytaty2App**.
 
 ## Spis treści
 
-- [[01_Główne_funkcje_aplikacji]]
+- [[Główne funkcje aplikacji]]
 - [[02_Struktura_projektu]]
 - [[03_Widoki]]
 - [[04_Frameworki_i_zależności]]
