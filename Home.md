@@ -32,53 +32,36 @@ Aplikacja skierowana jest do czytelników, którzy chcą gromadzić i organizowa
 
 
 ```
-Cytaty2App/
-├── Cytaty2App/
-│   ├── App.swift                     # Główny punkt wejścia aplikacji
-│   ├── ContentView.swift
-│
-│   ├── Views/
-│   │   ├── Book/
-│   │   │   ├── BookListView.swift
-│   │   │   ├── BookDetailView.swift
-│   │   │   ├── AddEditBookView.swift
-│   │   │   └── SearchBooksView.swift
-│   │   ├── Quote/
-│   │   │   ├── QuoteDetailView.swift
-│   │   │   ├── QuoteRowView.swift
-│   │   │   ├── AddQuoteView.swift
-│   │   │   ├── EditQuoteView.swift
-│   │   │   └── AllQuotesView.swift
-│   │   ├── Settings/
-│   │   │   ├── SettingsView.swift
-│   │   │   └── ColorSchemeSelectionView.swift
-│   │   ├── Components/
-│   │   │   ├── SearchBar.swift
-│   │   │   ├── ExportView.swift
-│   │   │   └── ImportView.swift
-│   │   └── RootView.swift
-│
-│   ├── Models/
-│   │   ├── Book.swift
-│   │   ├── Quote.swift
-│   │   └── ColorScheme.swift
-│
-│   ├── ViewModels/
-│   │   └── QuoteViewModel.swift
-│
-│   ├── Services/
-│   │   ├── StorageService.swift
-│   │   ├── NetworkService.swift
-│   │   └── ColorSchemeService.swift
-│
-│   └── Utils/
-│       ├── ColorEnvironment.swift
-│       ├── ColorMapping.swift
-│       ├── GlobalColorModifiers.swift
-│       └── ViewColorExtensions.swift
-│
-└── Packages/
-    └── (zależności Swift Package Manager)
+📁 Cytaty2App  
+├── 📁 Cytaty2App.xcodeproj  
+├── 📁 Cytaty2App  
+│   ├── 📁 Models  
+│   │   ├── 📄 Book.swift  
+│   │   ├── 📄 ColorScheme.swift  
+│   │   ├── 📄 GoogleBooksModels.swift  
+│   │   └── 📄 Quote.swift  
+│   ├── 📁 Services  
+│   │   ├── 📄 ColorSchemeService.swift  
+│   │   ├── 📄 NetworkService.swift  
+│   │   └── 📄 StorageService.swift  
+│   ├── 📁 Utils  
+│   │   ├── 📄 Color+Hex.swift  
+│   │   ├── 📄 ColorEnvironment.swift  
+│   │   ├── 📄 ColorMapping.swift  
+│   │   ├── 📄 GlobalColorModifiers.swift  
+│   │   └── 📄 ViewColorExtensions.swift  
+│   ├── 📁 ViewModels  
+│   ├── 📁 Views  
+│   │   ├── 📁 Book  
+│   │   ├── 📁 Components  
+│   │   ├── 📁 Quote  
+│   │   ├── 📁 Settings  
+│   │   ├── 📄 ContentView.swift  
+│   │   ├── 📄 RootView.swift  
+│   │   └── 📄 TestColorView.swift  
+│   ├── 📄 Assets.xcassets  
+│   └── 📄 Cytaty2AppApp.swift  
+
 ```
 
 
